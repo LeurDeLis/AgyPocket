@@ -1,0 +1,73 @@
+# ========================
+# IDE & Editor Project Files
+# ========================
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.cursor/
+.fleet/
+.settings/
+.classpath
+.project
+*.sublime-project
+*.sublime-workspace
+
+# ========================
+# Gradle & Kotlin Cache / Build
+# ========================
+.gradle/
+.kotlin/
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+gradle-app.setting
+
+# ========================
+# Local Environment & Signing Secrets
+# ========================
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# ========================
+# Built Android Packages & Bytecode
+# ========================
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+app/release/
+
+# ========================
+# Logs, Crashes, Profiling & Reports
+# ========================
+*.log
+*.hprof
+hs_err_pid*.log
+replay_pid*.log
+lint-results*.html
+lint-results*.xml
+jacoco*.exec
+
+# ========================
+# OS & Temporary Files
+# ========================
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
