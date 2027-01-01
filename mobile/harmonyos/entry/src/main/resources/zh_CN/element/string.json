@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "AgyPocket 鸿蒙原生客户端"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "AgyPocket 局域网桌面伴侣"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "AgyPocket"
+    }
+  ]
+}

@@ -15,34 +15,77 @@
 *.sublime-workspace
 
 # ========================
-# Gradle & Kotlin Cache / Build
+# Dependencies & Build Outputs (All Targets)
+# ========================
+node_modules/
+oh_modules/
+build/
+**/build/
+dist/
+**/dist/
+
+# ========================
+# Desktop Plugin (Node / Antigravity)
+# ========================
+plugin/node_modules/
+plugin/dist/
+plugin/*.tgz
+plugin/.plugin-data/
+plugin/plugin_data/
+plugin/auth.json
+plugin/runtime.json
+
+# ========================
+# Native Android (mobile/android) & Gradle / Kotlin Cache
 # ========================
 .gradle/
 .kotlin/
-build/
-**/build/
 captures/
 .externalNativeBuild/
 .cxx/
 gradle-app.setting
+mobile/android/.gradle/
+mobile/android/.kotlin/
+mobile/android/local.properties
+mobile/android/app/build/
+mobile/android/app/release/
+
+# ========================
+# HarmonyOS NEXT (mobile/harmonyos) & Hvigor
+# ========================
+.hvigor/
+mobile/harmonyos/oh_modules/
+mobile/harmonyos/node_modules/
+mobile/harmonyos/.hvigor/
+mobile/harmonyos/.idea/
+mobile/harmonyos/build/
+mobile/harmonyos/entry/build/
+mobile/harmonyos/.sign/
 
 # ========================
 # Local Environment & Signing Secrets
 # ========================
+.sign/
 local.properties
 keystore.properties
 *.jks
 *.keystore
+*.p12
+*.cer
+*.p7b
 
 # ========================
-# Built Android Packages & Bytecode
+# Built Mobile Packages & Bytecode
 # ========================
 *.apk
 *.ap_
 *.aab
+*.hap
+*.app
+*.hsp
+*.har
 *.dex
 *.class
-app/release/
 
 # ========================
 # Logs, Crashes, Profiling & Reports

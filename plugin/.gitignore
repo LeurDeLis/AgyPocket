@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build & packaging outputs
+dist/
+*.tgz
+
+# Runtime data & local environment / secrets
+.env
+.env.*
+!.env.example
+.plugin-data/
+plugin_data/
+auth.json
+runtime.json
+
+# Logs, caches & test coverage
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+.nyc_output/
+.cache/
+.eslintcache
+*.tsbuildinfo
+
+# Editor & IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

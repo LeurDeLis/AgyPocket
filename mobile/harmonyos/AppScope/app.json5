@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "com.mfk.agypocket.hm",
+    "vendor": "mfk",
+    "versionCode": 1020000,
+    "versionName": "1.2.0",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "modelVersion": "5.1.0",
+  "name": "agypocket_harmonyos",
+  "version": "1.2.0",
+  "description": "AgyPocket pure native HarmonyOS NEXT (ArkTS / ArkUI Stage) LAN companion",
+  "main": "",
+  "author": "mfk",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,11 @@
+{
+  "name": "agy-pocket",
+  "displayName": "AgyPocket",
+  "version": "1.2.0",
+  "description": "掌上反重力（AgyPocket）：局域网手机伴侣与实时对话查看器。实时同步本地项目与会话记录，支持从手机网页/APP 发送消息与图片直达电脑当前对话，提供用量监控桥接与局域网 APP 本地更新。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 AgyPocket 手机连接面板",
+    "查看 AgyPocket 局域网连接状态与手机网页地址"
+  ]
+}

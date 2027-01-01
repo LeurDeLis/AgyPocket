@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "bridge": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/dist/mcp-server.cjs"
+      ],
+      "env": {
+        "AGY_POCKET_PLUGIN_DATA": "${PLUGIN_DATA}",
+        "AGY_POCKET_PLUGIN_ROOT": "${PLUGIN_ROOT}"
+      }
+    }
+  }
+}

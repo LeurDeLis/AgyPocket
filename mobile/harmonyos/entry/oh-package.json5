@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.2.0",
+  "description": "AgyPocket HarmonyOS NEXT entry module",
+  "main": "",
+  "author": "mfk",
+  "license": "MIT",
+  "dependencies": {}
+}

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "AgyPocket HarmonyOS NEXT Client"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "AgyPocket LAN Companion"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "AgyPocket"
+    }
+  ]
+}
